@@ -1,3 +1,5 @@
+package designpattern.creational;
+
 import java.util.Map;
 
 public class SingletonCar {
